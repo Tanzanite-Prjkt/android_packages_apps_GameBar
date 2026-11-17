@@ -38,6 +38,7 @@
         android:targetSdkVersion="35"/>
 
     <application
+        android:name=".GameBarApplication"
         android:label="@string/app_title"
         android:icon="@mipmap/ic_gamebar_launcher"
         android:persistent="true"
